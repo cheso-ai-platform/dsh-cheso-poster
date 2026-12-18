@@ -1,7 +1,7 @@
 {
   "name": "dsh-cheso-poster",
   "version": "0.1.1",
-  "description": "Design event, promotional, and campaign posters with Cheso in DeepSeek Harness.",
+  "description": "Use Cheso in DeepSeek Harness to design posters for events, promotions, and campaigns.",
   "exports": {
     "./cordis.patch.yml": "./cordis.patch.yml",
     "./package.json": "./package.json",

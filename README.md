@@ -2,7 +2,7 @@
 
 English | [简体中文](README.zh.md)
 
-Design event, promotional, and campaign posters with [Cheso](https://cheso.ai). Preview the result in DeepSeek Harness and continue editing in Cheso.
+Use [Cheso](https://cheso.ai) in DeepSeek Harness to design posters for events, promotions, and campaigns. Preview the result in DeepSeek Harness and continue editing in Cheso.
 
 ## Installation and usage
 
